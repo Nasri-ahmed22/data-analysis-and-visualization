@@ -1,0 +1,89 @@
+/* Style général */
+body {
+    background-color: #f3f4f6;
+    font-family: Arial, sans-serif;
+    color: #374151;
+    margin: 20px;
+}
+
+/* Titre principal */
+h1 {
+    text-align: center;
+    color: #1f2937;
+    padding: 20px;
+}
+
+/* Titres secondaires */
+h3 {
+    color: #374151;
+}
+
+/* Colonne des filtres */
+.filtres {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-sizing: border-box;
+}
+
+/* Colonne des graphiques */
+.visualisations {
+    padding: 20px;
+    box-sizing: border-box;
+    min-width: 0;
+}
+
+/* Les graphiques */
+.dash-graph {
+    background-color: white;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+/* Les labels */
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.colonnes {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 18px;
+}
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.stat-card, .resultats {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 12px 16px;
+    color: #374151;
+}
+
+.stat-card h4, .stat-card p {
+    margin: 4px 0;
+}
+
+.resultats {
+    margin-top: 12px;
+}
+
+@media (max-width: 800px) {
+    .colonnes {
+        display: block;
+    }
+
+    .colonnes > .filtres, .colonnes > .visualisations {
+        width: 100% !important;
+    }
+}
